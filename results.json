@@ -1483,10 +1483,10 @@
   {
    "downloads": 14963690,
    "name": "tree-sitter-javascript",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 14806724,
@@ -16665,5 +16665,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Saturday, 28 November 2026, 20:22:48 UTC"
+ "last_update": "Sunday, 29 November 2026, 07:43:56 UTC"
 }
