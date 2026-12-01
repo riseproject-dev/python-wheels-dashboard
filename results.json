@@ -3187,10 +3187,10 @@
   {
    "downloads": 3126323,
    "name": "tree-sitter-swift",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 3118276,
@@ -11915,10 +11915,10 @@
   {
    "downloads": 147659,
    "name": "cargo-lambda",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 147597,
@@ -12307,10 +12307,10 @@
   {
    "downloads": 136746,
    "name": "docvortex",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 136542,
@@ -13651,10 +13651,10 @@
   {
    "downloads": 110135,
    "name": "arc4",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 110003,
@@ -17521,5 +17521,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Tuesday, 01 December 2026, 12:43:48 UTC"
+ "last_update": "Tuesday, 01 December 2026, 18:39:57 UTC"
 }
