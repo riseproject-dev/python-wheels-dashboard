@@ -787,10 +787,10 @@
   {
    "downloads": 57118761,
    "name": "av",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 55728932,
@@ -12027,10 +12027,10 @@
   {
    "downloads": 144897,
    "name": "packingsolver",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 144873,
@@ -17529,5 +17529,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Sunday, 06 December 2026, 18:29:48 UTC"
+ "last_update": "Monday, 07 December 2026, 00:49:21 UTC"
 }
