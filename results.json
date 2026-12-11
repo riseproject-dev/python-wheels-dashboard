@@ -243,10 +243,10 @@
   {
    "downloads": 298042273,
    "name": "wcwidth",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 292668995,
@@ -2283,10 +2283,10 @@
   {
    "downloads": 5947617,
    "name": "python-box",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 5881178,
@@ -17537,5 +17537,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Friday, 11 December 2026, 12:40:21 UTC"
+ "last_update": "Friday, 11 December 2026, 18:34:09 UTC"
 }
