@@ -14689,6 +14689,14 @@
    "rise_registry": true
   },
   {
+   "downloads": 93719,
+   "name": "logic2-automation",
+   "css_class": "warning",
+   "icon": "\u2717",
+   "riscv64_wheel": false,
+   "rise_registry": false
+  },
+  {
    "downloads": 93614,
    "name": "doppler-dsp",
    "css_class": "rise",
@@ -17529,5 +17537,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Thursday, 10 December 2026, 18:35:48 UTC"
+ "last_update": "Friday, 11 December 2026, 00:53:53 UTC"
 }
