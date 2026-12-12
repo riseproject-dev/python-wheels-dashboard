@@ -4403,10 +4403,10 @@
   {
    "downloads": 1694925,
    "name": "jh2",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 1679587,
@@ -4795,10 +4795,10 @@
   {
    "downloads": 1407079,
    "name": "pyomo",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 1395574,
@@ -17537,5 +17537,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Saturday, 12 December 2026, 06:41:30 UTC"
+ "last_update": "Saturday, 12 December 2026, 12:35:44 UTC"
 }
