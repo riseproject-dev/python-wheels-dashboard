@@ -3803,10 +3803,10 @@
   {
    "downloads": 2353916,
    "name": "coredis",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 2341723,
@@ -17537,5 +17537,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Friday, 11 December 2026, 18:34:09 UTC"
+ "last_update": "Saturday, 12 December 2026, 00:54:34 UTC"
 }
