@@ -6571,10 +6571,10 @@
   {
    "downloads": 657163,
    "name": "cua-driver",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 655564,
@@ -7803,10 +7803,10 @@
   {
    "downloads": 426976,
    "name": "mistralai-vibe-harness",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 425671,
@@ -7851,10 +7851,10 @@
   {
    "downloads": 421154,
    "name": "solana-anchor-events",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 421046,
@@ -14337,6 +14337,14 @@
    "rise_registry": true
   },
   {
+   "downloads": 99601,
+   "name": "indic-transliteration",
+   "css_class": "warning",
+   "icon": "\u2717",
+   "riscv64_wheel": false,
+   "rise_registry": false
+  },
+  {
    "downloads": 99530,
    "name": "g722",
    "css_class": "success",
@@ -17545,5 +17553,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 14 December 2026, 06:56:45 UTC"
+ "last_update": "Monday, 14 December 2026, 12:40:29 UTC"
 }
