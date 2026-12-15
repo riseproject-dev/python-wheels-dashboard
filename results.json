@@ -8971,10 +8971,10 @@
   {
    "downloads": 284456,
    "name": "postgast",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 283260,
@@ -9059,10 +9059,10 @@
   {
    "downloads": 275315,
    "name": "local-wallet-standard",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 275143,
@@ -9171,10 +9171,10 @@
   {
    "downloads": 268626,
    "name": "astral-yaml",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 268057,
@@ -9443,10 +9443,10 @@
   {
    "downloads": 245995,
    "name": "fastpybase64",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 245882,
@@ -12219,10 +12219,10 @@
   {
    "downloads": 140519,
    "name": "pvxslibs",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 140204,
@@ -13355,10 +13355,10 @@
   {
    "downloads": 116844,
    "name": "py-rattler",
-   "css_class": "success",
-   "icon": "\u2713",
-   "riscv64_wheel": true,
-   "rise_registry": false
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
+   "riscv64_wheel": false,
+   "rise_registry": true
   },
   {
    "downloads": 116320,
@@ -17561,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Tuesday, 15 December 2026, 06:45:37 UTC"
+ "last_update": "Tuesday, 15 December 2026, 12:41:06 UTC"
 }
