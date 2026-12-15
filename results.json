@@ -2947,10 +2947,10 @@
   {
    "downloads": 3522610,
    "name": "dm-tree",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 3504707,
@@ -17561,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 14 December 2026, 18:36:05 UTC"
+ "last_update": "Tuesday, 15 December 2026, 00:53:28 UTC"
 }
