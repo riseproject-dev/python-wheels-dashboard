@@ -11827,10 +11827,10 @@
   {
    "downloads": 153351,
    "name": "muru",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 152632,
@@ -11987,18 +11987,18 @@
   {
    "downloads": 146647,
    "name": "ry",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 146532,
    "name": "ihm",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 146166,
@@ -12027,10 +12027,10 @@
   {
    "downloads": 145337,
    "name": "jscpd",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 145143,
@@ -12243,18 +12243,18 @@
   {
    "downloads": 139800,
    "name": "sid-sdk",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 139677,
    "name": "valgebra",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 139588,
@@ -12667,10 +12667,10 @@
   {
    "downloads": 128718,
    "name": "pysilero-vad",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 128404,
@@ -12731,10 +12731,10 @@
   {
    "downloads": 127268,
    "name": "rjsonnet",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 126892,
@@ -12811,10 +12811,10 @@
   {
    "downloads": 125444,
    "name": "covalence",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 125430,
@@ -12971,10 +12971,10 @@
   {
    "downloads": 121840,
    "name": "bubblewrap-bin",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 121821,
@@ -12987,10 +12987,10 @@
   {
    "downloads": 121774,
    "name": "comma-deps-raylib",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 121527,
@@ -13027,10 +13027,10 @@
   {
    "downloads": 121097,
    "name": "crowdypy",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 120842,
@@ -13051,10 +13051,10 @@
   {
    "downloads": 120644,
    "name": "comma-deps-acados",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 120578,
@@ -13187,10 +13187,10 @@
   {
    "downloads": 119049,
    "name": "comma-deps-eigen",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 119012,
@@ -13203,10 +13203,10 @@
   {
    "downloads": 118972,
    "name": "comma-deps-zstd",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 118935,
@@ -13331,10 +13331,10 @@
   {
    "downloads": 117062,
    "name": "comfy-agent-node",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 116979,
@@ -13379,10 +13379,10 @@
   {
    "downloads": 115240,
    "name": "radixtarget",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 115197,
@@ -13707,10 +13707,10 @@
   {
    "downloads": 109635,
    "name": "embedded-postgres",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 109563,
@@ -13723,10 +13723,10 @@
   {
    "downloads": 109504,
    "name": "witan",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 109377,
@@ -13811,10 +13811,10 @@
   {
    "downloads": 108349,
    "name": "flexablelib-speedups",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 108205,
@@ -14035,10 +14035,10 @@
   {
    "downloads": 103950,
    "name": "rhoban-cmeel-jsoncpp",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 103924,
@@ -17561,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Wednesday, 16 December 2026, 06:34:02 UTC"
+ "last_update": "Wednesday, 16 December 2026, 12:33:36 UTC"
 }
