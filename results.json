@@ -6291,10 +6291,10 @@
   {
    "downloads": 740140,
    "name": "minijinja",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 738726,
@@ -7795,10 +7795,10 @@
   {
    "downloads": 428934,
    "name": "primer3-py",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 426976,
@@ -10715,10 +10715,10 @@
   {
    "downloads": 188121,
    "name": "sqlfluffrs",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 187973,
@@ -14227,10 +14227,10 @@
   {
    "downloads": 101959,
    "name": "opening-hours-py",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 101764,
@@ -17561,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Thursday, 17 December 2026, 00:42:02 UTC"
+ "last_update": "Thursday, 17 December 2026, 06:35:55 UTC"
 }
