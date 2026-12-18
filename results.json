@@ -9715,10 +9715,10 @@
   {
    "downloads": 226542,
    "name": "tfparse",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 225605,
@@ -15171,10 +15171,10 @@
   {
    "downloads": 88384,
    "name": "semble-grammars",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 88038,
@@ -15299,10 +15299,10 @@
   {
    "downloads": 86970,
    "name": "metatensor-torch",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 86724,
@@ -15379,10 +15379,10 @@
   {
    "downloads": 86117,
    "name": "jsbsim",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 86091,
@@ -17561,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Friday, 18 December 2026, 12:34:20 UTC"
+ "last_update": "Friday, 18 December 2026, 18:29:54 UTC"
 }
