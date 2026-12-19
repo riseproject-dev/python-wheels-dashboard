@@ -3539,10 +3539,10 @@
   {
    "downloads": 2628257,
    "name": "editdistance",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 2627838,
@@ -15611,10 +15611,10 @@
   {
    "downloads": 83275,
    "name": "pyperscan",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 83245,
@@ -17561,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Saturday, 19 December 2026, 06:34:09 UTC"
+ "last_update": "Saturday, 19 December 2026, 12:30:38 UTC"
 }
