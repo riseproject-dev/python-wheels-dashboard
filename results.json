@@ -715,10 +715,10 @@
   {
    "downloads": 73164824,
    "name": "opencv-python-headless",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 69117714,
@@ -10019,10 +10019,10 @@
   {
    "downloads": 214099,
    "name": "d2-bin",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 214071,
@@ -15411,10 +15411,10 @@
   {
    "downloads": 85925,
    "name": "smlibpy",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 85664,
@@ -15467,10 +15467,10 @@
   {
    "downloads": 85212,
    "name": "sqlload-cli",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 85160,
@@ -15523,10 +15523,10 @@
   {
    "downloads": 84466,
    "name": "sqlload",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 84341,
@@ -17553,5 +17553,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Sunday, 20 December 2026, 12:31:19 UTC"
+ "last_update": "Sunday, 20 December 2026, 18:31:12 UTC"
 }
