@@ -4651,10 +4651,10 @@
   {
    "downloads": 1526635,
    "name": "resiliparse",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 1512407,
@@ -17553,5 +17553,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 21 December 2026, 00:51:27 UTC"
+ "last_update": "Monday, 21 December 2026, 06:44:38 UTC"
 }
