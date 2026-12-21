@@ -16163,10 +16163,10 @@
   {
    "downloads": 77309,
    "name": "pyfai",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 77287,
@@ -16267,10 +16267,10 @@
   {
    "downloads": 76650,
    "name": "uu-graph-r",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 76627,
@@ -16355,10 +16355,10 @@
   {
    "downloads": 75649,
    "name": "btclib-secp256k1",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 75465,
@@ -16387,10 +16387,10 @@
   {
    "downloads": 75274,
    "name": "pysui-fastcrypto",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 75235,
@@ -16411,18 +16411,18 @@
   {
    "downloads": 75116,
    "name": "materialx",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 75054,
    "name": "openodd-py",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 74912,
@@ -16467,10 +16467,10 @@
   {
    "downloads": 74686,
    "name": "dioptrin",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 74678,
@@ -16523,10 +16523,10 @@
   {
    "downloads": 74539,
    "name": "statsx",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 74431,
@@ -16643,10 +16643,10 @@
   {
    "downloads": 73418,
    "name": "mars-agents",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 73394,
@@ -16667,10 +16667,10 @@
   {
    "downloads": 73361,
    "name": "contourrs",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 73300,
@@ -17553,5 +17553,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 21 December 2026, 06:44:38 UTC"
+ "last_update": "Monday, 21 December 2026, 12:35:05 UTC"
 }
