@@ -4851,10 +4851,10 @@
   {
    "downloads": 1378126,
    "name": "oss-harmony",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 1377472,
@@ -5419,10 +5419,10 @@
   {
    "downloads": 1078503,
    "name": "pin",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 1077099,
@@ -5747,10 +5747,10 @@
   {
    "downloads": 929711,
    "name": "mjml-python",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 924821,
@@ -6627,10 +6627,10 @@
   {
    "downloads": 640233,
    "name": "delta-kernel-rust-sharing-wrapper",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
-   "rise_registry": true
+   "rise_registry": false
   },
   {
    "downloads": 640113,
@@ -16539,18 +16539,18 @@
   {
    "downloads": 74264,
    "name": "typedb-driver",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 74116,
    "name": "raygeo",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 73984,
@@ -16563,10 +16563,10 @@
   {
    "downloads": 73893,
    "name": "line-protocol-parser",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 73875,
@@ -16659,10 +16659,10 @@
   {
    "downloads": 73380,
    "name": "pulumi-resource-gcpx",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 73361,
@@ -17553,5 +17553,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 21 December 2026, 12:35:05 UTC"
+ "last_update": "Monday, 21 December 2026, 18:31:13 UTC"
 }
