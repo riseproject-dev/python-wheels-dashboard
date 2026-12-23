@@ -4435,10 +4435,10 @@
   {
    "downloads": 1660825,
    "name": "crcmod-plus",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
-   "riscv64_wheel": false,
-   "rise_registry": true
+   "css_class": "success",
+   "icon": "\u2713",
+   "riscv64_wheel": true,
+   "rise_registry": false
   },
   {
    "downloads": 1650179,
@@ -14299,10 +14299,10 @@
   {
    "downloads": 100097,
    "name": "pymbusparser",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 100089,
@@ -15083,10 +15083,10 @@
   {
    "downloads": 89304,
    "name": "tinysoundfont",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 89275,
@@ -16131,10 +16131,10 @@
   {
    "downloads": 77609,
    "name": "kaldi-decoder",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 77543,
@@ -16595,10 +16595,10 @@
   {
    "downloads": 73852,
    "name": "pysciqlop-cache",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 73769,
@@ -16963,10 +16963,10 @@
   {
    "downloads": 70550,
    "name": "release-tag",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 70533,
@@ -16995,10 +16995,10 @@
   {
    "downloads": 70437,
    "name": "batman-package",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 70387,
@@ -17019,10 +17019,10 @@
   {
    "downloads": 70310,
    "name": "pywebrtc-audio",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 70299,
@@ -17561,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Tuesday, 22 December 2026, 18:33:49 UTC"
+ "last_update": "Wednesday, 23 December 2026, 00:43:47 UTC"
 }
