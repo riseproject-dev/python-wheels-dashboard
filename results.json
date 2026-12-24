@@ -6321,6 +6321,14 @@
    "rise_registry": false
   },
   {
+   "downloads": 724704,
+   "name": "gliner",
+   "css_class": "pure-py",
+   "icon": "\ud83d\udc0d",
+   "riscv64_wheel": false,
+   "rise_registry": false
+  },
+  {
    "downloads": 723703,
    "name": "gpiod",
    "css_class": "rise",
@@ -17051,10 +17059,10 @@
   {
    "downloads": 69990,
    "name": "pyccl",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 69918,
@@ -17115,10 +17123,10 @@
   {
    "downloads": 69335,
    "name": "passagemath-planarity",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 69187,
@@ -17299,10 +17307,10 @@
   {
    "downloads": 68026,
    "name": "elaraai-east-py",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 67909,
@@ -17561,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Thursday, 24 December 2026, 06:36:10 UTC"
+ "last_update": "Thursday, 24 December 2026, 12:32:17 UTC"
 }
