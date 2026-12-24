@@ -14331,10 +14331,10 @@
   {
    "downloads": 99884,
    "name": "django-rusty-templates-agentic",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 99853,
@@ -16739,10 +16739,10 @@
   {
    "downloads": 72868,
    "name": "omfiles",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 72831,
@@ -16963,10 +16963,10 @@
   {
    "downloads": 70583,
    "name": "mefikit",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 70550,
@@ -16979,10 +16979,10 @@
   {
    "downloads": 70533,
    "name": "chatxdk",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 70486,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Thursday, 24 December 2026, 12:32:17 UTC"
+ "last_update": "Thursday, 24 December 2026, 18:29:57 UTC"
 }
