@@ -9347,10 +9347,10 @@
   {
    "downloads": 255824,
    "name": "leptris",
-   "css_class": "success",
-   "icon": "\u2713",
-   "riscv64_wheel": true,
-   "rise_registry": false
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
+   "riscv64_wheel": false,
+   "rise_registry": true
   },
   {
    "downloads": 255392,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Friday, 25 December 2026, 12:33:43 UTC"
+ "last_update": "Friday, 25 December 2026, 18:32:33 UTC"
 }
