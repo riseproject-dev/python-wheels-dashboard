@@ -8219,10 +8219,10 @@
   {
    "downloads": 361970,
    "name": "gdstk",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 361698,
@@ -9811,10 +9811,10 @@
   {
    "downloads": 223436,
    "name": "s3torchconnectorclient",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 223369,
@@ -16723,10 +16723,10 @@
   {
    "downloads": 72949,
    "name": "ai-edge-model-explorer-adapter",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 72936,
@@ -16899,10 +16899,10 @@
   {
    "downloads": 71215,
    "name": "fastcdc",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 71050,
@@ -17387,10 +17387,10 @@
   {
    "downloads": 67535,
    "name": "najaeda",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 67515,
@@ -17475,10 +17475,10 @@
   {
    "downloads": 67242,
    "name": "astral-dev-toolchain-hyperfine",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 67236,
@@ -17491,10 +17491,10 @@
   {
    "downloads": 67112,
    "name": "rustup",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 67096,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Saturday, 26 December 2026, 06:36:28 UTC"
+ "last_update": "Saturday, 26 December 2026, 12:31:09 UTC"
 }
