@@ -11011,10 +11011,10 @@
   {
    "downloads": 177895,
    "name": "gtsam",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 177875,
@@ -11451,10 +11451,10 @@
   {
    "downloads": 167336,
    "name": "nodejs-bin",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 166756,
@@ -13075,10 +13075,10 @@
   {
    "downloads": 120551,
    "name": "rebound",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 120499,
@@ -14555,10 +14555,10 @@
   {
    "downloads": 96171,
    "name": "wolfxl",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 95900,
@@ -17035,10 +17035,10 @@
   {
    "downloads": 70299,
    "name": "pyramids-core",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 70190,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Friday, 25 December 2026, 18:32:33 UTC"
+ "last_update": "Saturday, 26 December 2026, 00:43:35 UTC"
 }
