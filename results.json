@@ -3841,14 +3841,6 @@
    "rise_registry": true
   },
   {
-   "downloads": 2303627,
-   "name": "aiocsv",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
-   "riscv64_wheel": false,
-   "rise_registry": true
-  },
-  {
    "downloads": 2274820,
    "name": "xgboost-cpu",
    "css_class": "rise",
@@ -12995,10 +12987,10 @@
   {
    "downloads": 121774,
    "name": "comma-deps-raylib",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 121527,
@@ -17483,10 +17475,10 @@
   {
    "downloads": 67236,
    "name": "bed-reader",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 67112,
@@ -17569,5 +17561,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Sunday, 27 December 2026, 06:35:44 UTC"
+ "last_update": "Sunday, 27 December 2026, 12:33:57 UTC"
 }
