@@ -11499,10 +11499,10 @@
   {
    "downloads": 165243,
    "name": "h2o-wave",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 164550,
@@ -12235,10 +12235,10 @@
   {
    "downloads": 140204,
    "name": "scrapli",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 139988,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 28 December 2026, 00:46:45 UTC"
+ "last_update": "Monday, 28 December 2026, 06:46:53 UTC"
 }
