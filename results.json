@@ -12179,10 +12179,10 @@
   {
    "downloads": 141820,
    "name": "threaded",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 141595,
@@ -12395,10 +12395,10 @@
   {
    "downloads": 135820,
    "name": "dotted-notation",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 135713,
@@ -17539,10 +17539,10 @@
   {
    "downloads": 66641,
    "name": "pyqrack",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 66599,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 28 December 2026, 06:46:53 UTC"
+ "last_update": "Monday, 28 December 2026, 12:34:01 UTC"
 }
