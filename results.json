@@ -8539,10 +8539,10 @@
   {
    "downloads": 325777,
    "name": "mcp-server-appwrite",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 325762,
@@ -14107,10 +14107,10 @@
   {
    "downloads": 103480,
    "name": "lammps",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 103461,
@@ -14355,10 +14355,10 @@
   {
    "downloads": 99601,
    "name": "indic-transliteration",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 99530,
@@ -15275,10 +15275,10 @@
   {
    "downloads": 87123,
    "name": "passagemath-meataxe",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 87115,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Tuesday, 29 December 2026, 12:33:35 UTC"
+ "last_update": "Tuesday, 29 December 2026, 18:32:36 UTC"
 }
