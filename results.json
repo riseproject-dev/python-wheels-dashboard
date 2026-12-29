@@ -1883,10 +1883,10 @@
   {
    "downloads": 9551084,
    "name": "shap",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 9369744,
@@ -14203,10 +14203,10 @@
   {
    "downloads": 102343,
    "name": "passagemath-glpk",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 102284,
@@ -15323,10 +15323,10 @@
   {
    "downloads": 86665,
    "name": "cbitstruct",
-   "css_class": "rise",
-   "icon": "\ud83d\udce6",
-   "riscv64_wheel": false,
-   "rise_registry": true
+   "css_class": "success",
+   "icon": "\u2713",
+   "riscv64_wheel": true,
+   "rise_registry": false
   },
   {
    "downloads": 86626,
@@ -17251,10 +17251,10 @@
   {
    "downloads": 68227,
    "name": "passagemath-modules",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 68181,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Monday, 28 December 2026, 18:31:44 UTC"
+ "last_update": "Tuesday, 29 December 2026, 00:54:10 UTC"
 }
