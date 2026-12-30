@@ -1907,10 +1907,10 @@
   {
    "downloads": 9219908,
    "name": "whenever",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 9072379,
@@ -4859,10 +4859,10 @@
   {
    "downloads": 1378126,
    "name": "oss-harmony",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 1377472,
@@ -5095,6 +5095,14 @@
    "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
    "rise_registry": true
+  },
+  {
+   "downloads": 1250485,
+   "name": "chonkie",
+   "css_class": "warning",
+   "icon": "\u2717",
+   "riscv64_wheel": false,
+   "rise_registry": false
   },
   {
    "downloads": 1249861,
@@ -5443,10 +5451,10 @@
   {
    "downloads": 1075987,
    "name": "pyjpegls",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 1074801,
@@ -5483,10 +5491,10 @@
   {
    "downloads": 1056950,
    "name": "protoc-gen-connect-python",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 1054450,
@@ -5755,10 +5763,10 @@
   {
    "downloads": 929711,
    "name": "mjml-python",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 924821,
@@ -7035,18 +7043,18 @@
   {
    "downloads": 552265,
    "name": "hoglint",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 550693,
    "name": "indexed-zstd",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 550637,
@@ -7667,10 +7675,10 @@
   {
    "downloads": 441224,
    "name": "redislite",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 440234,
@@ -17569,5 +17577,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Wednesday, 30 December 2026, 06:36:48 UTC"
+ "last_update": "Wednesday, 30 December 2026, 12:33:42 UTC"
 }
