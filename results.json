@@ -14851,10 +14851,10 @@
   {
    "downloads": 92010,
    "name": "passagemath-libecm",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 91925,
@@ -17419,10 +17419,10 @@
   {
    "downloads": 67419,
    "name": "passagemath-m4ri-m4rie",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 67407,
@@ -17569,5 +17569,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Tuesday, 29 December 2026, 18:32:36 UTC"
+ "last_update": "Wednesday, 30 December 2026, 00:43:26 UTC"
 }
