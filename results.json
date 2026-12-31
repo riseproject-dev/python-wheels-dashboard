@@ -9595,10 +9595,10 @@
   {
    "downloads": 235301,
    "name": "pyroomacoustics",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 235204,
@@ -9619,10 +9619,10 @@
   {
    "downloads": 234043,
    "name": "mitsuba",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 233787,
@@ -10307,10 +10307,10 @@
   {
    "downloads": 202235,
    "name": "panda3d",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 202116,
@@ -10867,10 +10867,10 @@
   {
    "downloads": 184028,
    "name": "pyclothoids",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 183783,
@@ -10891,10 +10891,10 @@
   {
    "downloads": 183562,
    "name": "opencolorio",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 183530,
@@ -10963,10 +10963,10 @@
   {
    "downloads": 180601,
    "name": "sxtwl",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 180461,
@@ -11187,10 +11187,10 @@
   {
    "downloads": 174565,
    "name": "pupil-apriltags",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 174527,
@@ -11347,10 +11347,10 @@
   {
    "downloads": 170076,
    "name": "tetgen",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 169721,
@@ -11467,10 +11467,10 @@
   {
    "downloads": 166756,
    "name": "aim",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 166691,
@@ -11491,10 +11491,10 @@
   {
    "downloads": 166343,
    "name": "base2048",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 165566,
@@ -11619,10 +11619,10 @@
   {
    "downloads": 159692,
    "name": "accesscontrol",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 159428,
@@ -17091,10 +17091,10 @@
   {
    "downloads": 69877,
    "name": "passagemath-bliss",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 69812,
@@ -17585,5 +17585,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Thursday, 31 December 2026, 06:38:57 UTC"
+ "last_update": "Thursday, 31 December 2026, 12:34:34 UTC"
 }
