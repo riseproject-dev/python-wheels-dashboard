@@ -12139,10 +12139,10 @@
   {
    "downloads": 143286,
    "name": "cloudcheck",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 142877,
@@ -14323,10 +14323,10 @@
   {
    "downloads": 100089,
    "name": "ouster-sdk",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 100047,
@@ -14531,10 +14531,10 @@
   {
    "downloads": 96866,
    "name": "picows",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 96612,
@@ -15275,10 +15275,10 @@
   {
    "downloads": 87295,
    "name": "pyvista-zstd",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 87262,
@@ -15419,10 +15419,10 @@
   {
    "downloads": 86023,
    "name": "finufft",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 85996,
@@ -16355,10 +16355,10 @@
   {
    "downloads": 76000,
    "name": "mavsdk",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 75979,
@@ -16803,10 +16803,10 @@
   {
    "downloads": 72593,
    "name": "openvino-genai",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 72202,
@@ -16867,10 +16867,10 @@
   {
    "downloads": 71542,
    "name": "ripser",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 71504,
@@ -17585,5 +17585,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Friday, 01 January 2027, 00:47:27 UTC"
+ "last_update": "Friday, 01 January 2027, 06:37:16 UTC"
 }
