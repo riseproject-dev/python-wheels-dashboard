@@ -7603,10 +7603,10 @@
   {
    "downloads": 526953,
    "name": "sgl-deepseek-recipe",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 526573,
@@ -8563,10 +8563,10 @@
   {
    "downloads": 362482,
    "name": "merman",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 361577,
@@ -9083,10 +9083,10 @@
   {
    "downloads": 307972,
    "name": "pg-query-python",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 307287,
@@ -9947,10 +9947,10 @@
   {
    "downloads": 248356,
    "name": "fast-blurhash",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 247941,
@@ -10075,10 +10075,10 @@
   {
    "downloads": 241698,
    "name": "stl-driver",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 241252,
@@ -11819,10 +11819,10 @@
   {
    "downloads": 176907,
    "name": "zyphra-textnorm",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 176793,
@@ -11915,10 +11915,10 @@
   {
    "downloads": 174092,
    "name": "tree-sitter-solidity",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 173715,
@@ -16619,10 +16619,10 @@
   {
    "downloads": 91388,
    "name": "akquant",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 91373,
@@ -16971,10 +16971,10 @@
   {
    "downloads": 87854,
    "name": "smoldot-light",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 87821,
@@ -17211,18 +17211,18 @@
   {
    "downloads": 84662,
    "name": "mecab-ko",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 84557,
    "name": "vina",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 84534,
@@ -17483,10 +17483,10 @@
   {
    "downloads": 81207,
    "name": "cosmos-xenna",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 81059,
@@ -17587,10 +17587,10 @@
   {
    "downloads": 80390,
    "name": "vesin-torch",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 80370,
@@ -17683,8 +17683,8 @@
   {
    "downloads": 79486,
    "name": "rdp-kit-server",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
    "rise_registry": false
   },
@@ -17779,8 +17779,8 @@
   {
    "downloads": 78742,
    "name": "rdp-kit-client",
-   "css_class": "pure-py",
-   "icon": "\ud83d\udc0d",
+   "css_class": "warning",
+   "icon": "\u2717",
    "riscv64_wheel": false,
    "rise_registry": false
   },
@@ -17843,10 +17843,10 @@
   {
    "downloads": 78344,
    "name": "greenify",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 78338,
@@ -18083,10 +18083,10 @@
   {
    "downloads": 75969,
    "name": "convertertools",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 75916,
@@ -18305,5 +18305,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Friday, 01 January 2027, 12:33:27 UTC"
+ "last_update": "Friday, 01 January 2027, 18:30:41 UTC"
 }
