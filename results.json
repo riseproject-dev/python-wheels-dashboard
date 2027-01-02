@@ -11491,10 +11491,10 @@
   {
    "downloads": 187645,
    "name": "sqlbabel-cli",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 187415,
@@ -12123,10 +12123,10 @@
   {
    "downloads": 167664,
    "name": "pyvalhalla",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 167002,
@@ -13083,10 +13083,10 @@
   {
    "downloads": 145323,
    "name": "ddtrace-native",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 145306,
@@ -13267,10 +13267,10 @@
   {
    "downloads": 142410,
    "name": "webai-provider",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 142363,
@@ -13363,10 +13363,10 @@
   {
    "downloads": 140410,
    "name": "immunum",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 140215,
@@ -14019,10 +14019,10 @@
   {
    "downloads": 128811,
    "name": "unicodedataplus",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 128438,
@@ -14035,10 +14035,10 @@
   {
    "downloads": 128422,
    "name": "xoscar",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 128399,
@@ -14155,10 +14155,10 @@
   {
    "downloads": 126570,
    "name": "unrar2-cffi",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 126533,
@@ -14283,10 +14283,10 @@
   {
    "downloads": 123796,
    "name": "ripgrep-python",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 123432,
@@ -14307,10 +14307,10 @@
   {
    "downloads": 123330,
    "name": "go-bin",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "rise",
+   "icon": "\ud83d\udce6",
    "riscv64_wheel": false,
-   "rise_registry": false
+   "rise_registry": true
   },
   {
    "downloads": 123251,
@@ -17683,8 +17683,8 @@
   {
    "downloads": 79486,
    "name": "rdp-kit-server",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "pure-py",
+   "icon": "\ud83d\udc0d",
    "riscv64_wheel": false,
    "rise_registry": false
   },
@@ -17779,8 +17779,8 @@
   {
    "downloads": 78742,
    "name": "rdp-kit-client",
-   "css_class": "warning",
-   "icon": "\u2717",
+   "css_class": "pure-py",
+   "icon": "\ud83d\udc0d",
    "riscv64_wheel": false,
    "rise_registry": false
   },
@@ -18305,5 +18305,5 @@
    "rise_registry": true
   }
  ],
- "last_update": "Saturday, 02 January 2027, 00:41:38 UTC"
+ "last_update": "Saturday, 02 January 2027, 06:34:42 UTC"
 }
